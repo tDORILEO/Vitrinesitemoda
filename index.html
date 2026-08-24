@@ -1,0 +1,345 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>ATHENA TI — Apresentação Comercial | Modelos de Loja</title>
+<meta name="description" content="Versão de amostragem comercial da ATHENA TI — Athenati.software com dois modelos de site para loja de roupas.">
+<style>
+:root{
+  --bg:#fff9f6;--surface:#ffffff;--surface2:#fff1eb;--text:#211916;--muted:#75645e;
+  --line:#eaded8;--accent:#e5535d;--accent2:#ff9b54;--dark:#2b211e;--green:#2f8f63;
+  --shadow:0 18px 46px rgba(54,34,29,.10)
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;background:var(--bg);color:var(--text);font-family:Inter,system-ui,-apple-system,"Segoe UI",sans-serif}
+button,a{font:inherit}
+button{cursor:pointer}
+a{text-decoration:none;color:inherit}
+.container{width:min(1220px,calc(100% - 28px));margin:auto}
+
+.topbar{
+  background:var(--dark);color:#fff;text-align:center;padding:10px 14px;font-size:11px;
+  letter-spacing:.03em
+}
+.header{
+  position:sticky;top:0;z-index:50;background:rgba(255,249,246,.94);
+  backdrop-filter:blur(16px);border-bottom:1px solid var(--line)
+}
+.header-inner{min-height:70px;display:flex;align-items:center;justify-content:space-between;gap:18px;padding:8px 0}
+.brand{display:flex;align-items:center;gap:10px;font-weight:900;letter-spacing:.06em}
+.logo{
+  width:40px;height:40px;border-radius:13px;background:linear-gradient(135deg,var(--accent),var(--accent2));
+  color:white;display:grid;place-items:center;font-weight:900
+}
+.header-note{font-size:12px;color:var(--muted)}
+.hero{padding:34px 0 24px}
+.hero-card{
+  border:1px solid var(--line);background:linear-gradient(135deg,#ffe9e2,#fff8f1);
+  border-radius:30px;padding:42px;box-shadow:var(--shadow);display:grid;
+  grid-template-columns:1.2fr .8fr;gap:28px;align-items:center
+}
+.kicker{font-size:11px;font-weight:900;letter-spacing:.18em;color:var(--accent);text-transform:uppercase}
+h1{font:500 clamp(40px,5vw,64px)/1 Georgia,serif;margin:10px 0 15px}
+.hero p{color:var(--muted);line-height:1.7;max-width:720px}
+.choice-mini{
+  background:rgba(255,255,255,.82);border:1px solid var(--line);border-radius:22px;padding:22px
+}
+.choice-mini strong{font-size:14px}
+.choice-mini p{font-size:12px;margin:6px 0 0}
+.demo-note{
+  margin:16px auto 0;padding:11px 14px;border:1px dashed #d49389;border-radius:15px;
+  background:#fff1ed;color:#7a3c36;font-size:11px;font-weight:800;text-align:center
+}
+
+.selector-wrap{padding:18px 0 0}
+.selector{
+  display:grid;grid-template-columns:1fr 1fr;gap:10px;background:#fff;border:1px solid var(--line);
+  border-radius:20px;padding:8px;box-shadow:0 10px 28px rgba(53,34,29,.06)
+}
+.switch{
+  border:0;border-radius:15px;padding:17px 20px;text-align:left;background:transparent;color:var(--text);
+  transition:.2s
+}
+.switch strong{display:block;font-size:15px}
+.switch span{display:block;font-size:11px;color:var(--muted);margin-top:4px}
+.switch.active{background:var(--dark);color:#fff;box-shadow:0 8px 20px rgba(43,33,30,.18)}
+.switch.active span{color:#d8c8c2}
+
+.preview-meta{
+  display:flex;justify-content:space-between;align-items:center;gap:16px;margin:18px 0 10px;
+  flex-wrap:wrap
+}
+.preview-meta h2{font:500 30px Georgia,serif;margin:0}
+.preview-meta p{margin:4px 0 0;color:var(--muted);font-size:12px}
+.preview-actions{display:flex;gap:8px;flex-wrap:wrap}
+.btn{
+  border:0;border-radius:13px;padding:11px 15px;font-weight:900
+}
+.btn-dark{background:var(--dark);color:#fff}
+.btn-light{background:#fff;border:1px solid var(--line);color:var(--text)}
+
+.preview-shell{
+  background:#2d2522;border-radius:24px;padding:10px;box-shadow:var(--shadow);
+  border:1px solid #493d39
+}
+.browserbar{
+  height:44px;display:flex;align-items:center;gap:9px;padding:0 10px;color:#d9cbc6;font-size:11px
+}
+.dots{display:flex;gap:6px}
+.dot{width:9px;height:9px;border-radius:50%;background:#7d6c66}
+.address{
+  flex:1;background:#403632;border:1px solid #564743;border-radius:10px;padding:8px 11px;
+  overflow:hidden;text-overflow:ellipsis;white-space:nowrap
+}
+.preview-frame{
+  width:100%;height:850px;border:0;border-radius:16px;background:white;display:block
+}
+
+.compare{padding:58px 0}
+.compare-head{text-align:center;max-width:720px;margin:0 auto 26px}
+.compare-head h2{font:500 42px Georgia,serif;margin:7px 0}
+.compare-head p{color:var(--muted);line-height:1.6}
+.table-wrap{overflow:auto;background:#fff;border:1px solid var(--line);border-radius:22px;box-shadow:var(--shadow)}
+table{width:100%;border-collapse:collapse;min-width:760px}
+th,td{padding:15px 18px;border-bottom:1px solid var(--line);text-align:center;font-size:12px}
+th:first-child,td:first-child{text-align:left}
+th{background:#fff7f3;font-size:13px}
+.yes{color:var(--green);font-weight:900}
+.no{color:#a59690}
+.highlight{background:#fffaf0}
+.recommend{
+  display:grid;grid-template-columns:1fr 1fr;gap:14px;margin-top:18px
+}
+.rec{
+  background:#fff;border:1px solid var(--line);border-radius:20px;padding:22px
+}
+.rec h3{font:500 26px Georgia,serif;margin:4px 0 8px}
+.rec p{color:var(--muted);font-size:12px;line-height:1.6;margin:0}
+.rec.ecom{border-color:#e7b6ad;background:#fff5f1}
+
+footer{border-top:1px solid var(--line);padding:34px 0 48px}
+.footer-inner{display:flex;justify-content:space-between;gap:20px;align-items:flex-start;flex-wrap:wrap}
+.footer-inner p{max-width:680px;color:var(--muted);font-size:12px;line-height:1.7}
+.watermark{
+  position:fixed;right:12px;bottom:12px;z-index:9999;pointer-events:none;
+  background:rgba(43,33,30,.94);color:#fff;border-radius:14px;padding:9px 12px;
+  font-size:10px;font-weight:900;box-shadow:0 12px 30px rgba(0,0,0,.2);text-align:right
+}
+.watermark small{display:block;color:#f0c3b8;margin-top:2px}
+
+@media(max-width:850px){
+  .hero-card{grid-template-columns:1fr}
+  .preview-frame{height:760px}
+}
+@media(max-width:620px){
+  .container{width:min(100% - 18px,1220px)}
+  .header-note{display:none}
+  .hero{padding-top:18px}
+  .hero-card{padding:26px 20px;border-radius:22px}
+  .selector{grid-template-columns:1fr}
+  .switch{padding:15px}
+  .preview-shell{padding:6px;border-radius:18px}
+  .browserbar{height:38px;padding:0 6px}
+  .preview-frame{height:720px;border-radius:12px}
+  .compare{padding:40px 0}
+  .compare-head h2{font-size:34px}
+  .recommend{grid-template-columns:1fr}
+  .watermark{right:7px;bottom:7px;font-size:9px;padding:7px 9px}
+}
+</style>
+</head>
+<body>
+
+<div class="topbar">⚠ VERSÃO DE AMOSTRAGEM / VITRINE • APRESENTAÇÃO COMERCIAL • ATHENA TI — Athenati.software</div>
+
+<header class="header">
+  <div class="container header-inner">
+    <div class="brand"><span class="logo">A</span> ATHENA TI</div>
+    <div class="header-note">Duas propostas • uma única apresentação</div>
+  </div>
+</header>
+
+<main>
+  <section class="hero">
+    <div class="container">
+      <div class="hero-card">
+        <div>
+          <div class="kicker">Apresentação comercial interativa</div>
+          <h1>Escolha como sua loja pode vender online.</h1>
+          <p>Veja os dois modelos sem sair desta página. A <strong>Vitrine/Catálogo</strong> apresenta os produtos e leva a cliente para o WhatsApp. O <strong>E-commerce</strong> permite realizar toda a jornada de compra dentro do próprio site.</p>
+        </div>
+        <div class="choice-mini">
+          <strong>Como usar esta demonstração</strong>
+          <p>Toque em uma das opções abaixo. A loja muda dentro da própria apresentação para você comparar a experiência na prática.</p>
+        </div>
+      </div>
+      <div class="demo-note">Todos os nomes, produtos, preços, contatos, pedidos e indicadores exibidos são fictícios e servem exclusivamente como amostragem da Athenati.software.</div>
+    </div>
+  </section>
+
+  <section class="selector-wrap">
+    <div class="container">
+      <div class="selector" role="tablist" aria-label="Escolher modelo de site">
+        <button type="button" class="switch active" data-view="catalogo" role="tab" aria-selected="true">
+          <strong>01 • Site Vitrine / Catálogo</strong>
+          <span>Apresentação profissional + produtos + fechamento pelo WhatsApp.</span>
+        </button>
+        <button type="button" class="switch" data-view="ecommerce" role="tab" aria-selected="false">
+          <strong>02 • Loja Virtual / E-commerce</strong>
+          <span>Carrinho + checkout + pagamento + entrega + painel administrativo.</span>
+        </button>
+      </div>
+
+      <div class="preview-meta">
+        <div>
+          <h2 id="previewTitle">Site Vitrine / Catálogo</h2>
+          <p id="previewDescription">Ideal para apresentar a loja e direcionar as vendas ao WhatsApp.</p>
+        </div>
+        <div class="preview-actions">
+          <button type="button" class="btn btn-light" id="scrollCompare">Comparar os modelos</button>
+          <button type="button" class="btn btn-dark" id="toggleView">Ver E-commerce</button>
+        </div>
+      </div>
+
+      <div class="preview-shell">
+        <div class="browserbar">
+          <div class="dots"><span class="dot"></span><span class="dot"></span><span class="dot"></span></div>
+          <div class="address" id="addressLabel">Amostragem • Vitrine / Catálogo • Athenati.software</div>
+        </div>
+        <iframe
+          id="previewFrame"
+          class="preview-frame"
+          src="02_Catalogo_WhatsApp/index.html"
+          title="Prévia do modelo Vitrine / Catálogo"
+        ></iframe>
+      </div>
+    </div>
+  </section>
+
+  <section class="compare" id="comparacao">
+    <div class="container">
+      <div class="compare-head">
+        <div class="kicker">Comparação rápida</div>
+        <h2>Qual modelo combina melhor com a loja?</h2>
+        <p>Os dois modelos podem receber a identidade visual, produtos, contatos e regras reais do negócio. A principal diferença está em onde a venda é concluída.</p>
+      </div>
+
+      <div class="table-wrap">
+        <table>
+          <thead>
+            <tr>
+              <th>Recurso</th>
+              <th>Vitrine / Catálogo</th>
+              <th class="highlight">E-commerce</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr><td>Apresentação profissional da marca</td><td class="yes">✓</td><td class="yes highlight">✓</td></tr>
+            <tr><td>Catálogo de produtos</td><td class="yes">✓</td><td class="yes highlight">✓</td></tr>
+            <tr><td>Filtros, categorias e promoções</td><td class="yes">✓</td><td class="yes highlight">✓</td></tr>
+            <tr><td>WhatsApp integrado</td><td class="yes">✓ Principal canal</td><td class="yes highlight">✓ Suporte</td></tr>
+            <tr><td>Carrinho de compras</td><td class="no">—</td><td class="yes highlight">✓</td></tr>
+            <tr><td>Checkout no próprio site</td><td class="no">—</td><td class="yes highlight">✓</td></tr>
+            <tr><td>PIX e cartão integrados</td><td class="no">Combinado no atendimento</td><td class="yes highlight">✓</td></tr>
+            <tr><td>Entrega / retirada no checkout</td><td class="no">Combinado no atendimento</td><td class="yes highlight">✓</td></tr>
+            <tr><td>Controle de pedidos</td><td class="no">Manual / WhatsApp</td><td class="yes highlight">✓</td></tr>
+            <tr><td>Painel administrativo</td><td class="no">Opcional</td><td class="yes highlight">✓</td></tr>
+          </tbody>
+        </table>
+      </div>
+
+      <div class="recommend">
+        <div class="rec">
+          <div class="kicker">Opção mais simples</div>
+          <h3>Vitrine / Catálogo</h3>
+          <p>Boa para quem já vende pelo Instagram e WhatsApp e quer organizar produtos, preços, promoções e informações em um endereço profissional.</p>
+        </div>
+        <div class="rec ecom">
+          <div class="kicker">Experiência completa</div>
+          <h3>E-commerce</h3>
+          <p>Boa para quem deseja automatizar a venda: cliente escolhe, adiciona ao carrinho, paga e define a entrega diretamente no site.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <div class="container footer-inner">
+    <div class="brand"><span class="logo">A</span> ATHENA TI</div>
+    <p><strong>VERSÃO DE AMOSTRAGEM / VITRINE.</strong> Esta apresentação foi criada para demonstrar possibilidades de desenvolvimento. A versão final será personalizada conforme identidade, catálogo, formas de pagamento, entrega e operação real da cliente.</p>
+  </div>
+</footer>
+
+<div class="watermark">ATHENA TI — Athenati.software<small>VERSÃO DE AMOSTRAGEM / VITRINE</small></div>
+
+<script>
+(() => {
+  const root = document;
+  const frame = root.getElementById("previewFrame");
+  const title = root.getElementById("previewTitle");
+  const description = root.getElementById("previewDescription");
+  const address = root.getElementById("addressLabel");
+  const toggle = root.getElementById("toggleView");
+  const compare = root.getElementById("scrollCompare");
+  const switches = [...root.querySelectorAll(".switch")];
+
+  const views = {
+    catalogo: {
+      src: "02_Catalogo_WhatsApp/index.html",
+      title: "Site Vitrine / Catálogo",
+      description: "Ideal para apresentar a loja e direcionar as vendas ao WhatsApp.",
+      address: "Amostragem • Vitrine / Catálogo • Athenati.software",
+      toggle: "Ver E-commerce",
+      iframeTitle: "Prévia do modelo Vitrine / Catálogo"
+    },
+    ecommerce: {
+      src: "01_Ecommerce/index.html",
+      title: "Loja Virtual / E-commerce",
+      description: "Experiência completa com carrinho, checkout, pagamento, entrega e painel.",
+      address: "Amostragem • E-commerce • Athenati.software",
+      toggle: "Ver Vitrine / Catálogo",
+      iframeTitle: "Prévia do modelo E-commerce"
+    }
+  };
+
+  let active = "catalogo";
+
+  function setView(next) {
+    if (!views[next]) return;
+    active = next;
+    const view = views[next];
+
+    frame.src = view.src;
+    frame.title = view.iframeTitle;
+    title.textContent = view.title;
+    description.textContent = view.description;
+    address.textContent = view.address;
+    toggle.textContent = view.toggle;
+
+    switches.forEach(btn => {
+      const selected = btn.dataset.view === next;
+      btn.classList.toggle("active", selected);
+      btn.setAttribute("aria-selected", selected ? "true" : "false");
+    });
+
+    document.querySelector(".preview-meta").scrollIntoView({behavior:"smooth", block:"start"});
+  }
+
+  switches.forEach(btn => {
+    btn.addEventListener("click", () => setView(btn.dataset.view));
+  });
+
+  toggle.addEventListener("click", () => {
+    setView(active === "catalogo" ? "ecommerce" : "catalogo");
+  });
+
+  compare.addEventListener("click", () => {
+    document.getElementById("comparacao").scrollIntoView({behavior:"smooth", block:"start"});
+  });
+})();
+</script>
+</body>
+</html>
